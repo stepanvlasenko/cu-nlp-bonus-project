@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.pyc
+logs/
+models/
+work/
+*.tmp
+.env
+*.key
+*.pem

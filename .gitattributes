@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.parquet binary
+*.npz binary
+*.cbm binary
+*.safetensors binary
+*.png binary

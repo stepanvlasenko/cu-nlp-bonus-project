@@ -1,0 +1,102 @@
+{
+  "n": 4113,
+  "unique": 4113,
+  "groups": 3788,
+  "neighbors": 0,
+  "endings": {
+    "false": {
+      "DeepSeek-V4-Flash-0731": 274,
+      "Llama-2-7b-chat-hf": 24,
+      "Llama-3.1-70B-Instruct": 150,
+      "Mistral-7B-Instruct-v0.3": 122,
+      "Qwen2-72B-Instruct": 199,
+      "Qwen3.5-122B-A10B-FP8-fix": 224,
+      "human": 0
+    },
+    "true": {
+      "DeepSeek-V4-Flash-0731": 0,
+      "Llama-2-7b-chat-hf": 0,
+      "Llama-3.1-70B-Instruct": 0,
+      "Mistral-7B-Instruct-v0.3": 0,
+      "Qwen2-72B-Instruct": 0,
+      "Qwen3.5-122B-A10B-FP8-fix": 0,
+      "human": 3120
+    }
+  },
+  "labels": {
+    "en": {
+      "DeepSeek-V4-Flash-0731": 125,
+      "Llama-2-7b-chat-hf": 24,
+      "Llama-3.1-70B-Instruct": 74,
+      "Mistral-7B-Instruct-v0.3": 93,
+      "Qwen2-72B-Instruct": 144,
+      "Qwen3.5-122B-A10B-FP8-fix": 102,
+      "human": 2302
+    },
+    "other": {
+      "DeepSeek-V4-Flash-0731": 7,
+      "Llama-2-7b-chat-hf": 0,
+      "Llama-3.1-70B-Instruct": 0,
+      "Mistral-7B-Instruct-v0.3": 2,
+      "Qwen2-72B-Instruct": 1,
+      "Qwen3.5-122B-A10B-FP8-fix": 3,
+      "human": 222
+    },
+    "ru": {
+      "DeepSeek-V4-Flash-0731": 142,
+      "Llama-2-7b-chat-hf": 0,
+      "Llama-3.1-70B-Instruct": 76,
+      "Mistral-7B-Instruct-v0.3": 27,
+      "Qwen2-72B-Instruct": 54,
+      "Qwen3.5-122B-A10B-FP8-fix": 119,
+      "human": 596
+    }
+  },
+  "folds": {
+    "0": {
+      "DeepSeek-V4-Flash-0731": 47,
+      "Llama-2-7b-chat-hf": 5,
+      "Llama-3.1-70B-Instruct": 22,
+      "Mistral-7B-Instruct-v0.3": 31,
+      "Qwen2-72B-Instruct": 49,
+      "Qwen3.5-122B-A10B-FP8-fix": 37,
+      "human": 624
+    },
+    "1": {
+      "DeepSeek-V4-Flash-0731": 54,
+      "Llama-2-7b-chat-hf": 3,
+      "Llama-3.1-70B-Instruct": 35,
+      "Mistral-7B-Instruct-v0.3": 26,
+      "Qwen2-72B-Instruct": 32,
+      "Qwen3.5-122B-A10B-FP8-fix": 39,
+      "human": 619
+    },
+    "2": {
+      "DeepSeek-V4-Flash-0731": 62,
+      "Llama-2-7b-chat-hf": 5,
+      "Llama-3.1-70B-Instruct": 28,
+      "Mistral-7B-Instruct-v0.3": 23,
+      "Qwen2-72B-Instruct": 39,
+      "Qwen3.5-122B-A10B-FP8-fix": 45,
+      "human": 616
+    },
+    "3": {
+      "DeepSeek-V4-Flash-0731": 52,
+      "Llama-2-7b-chat-hf": 6,
+      "Llama-3.1-70B-Instruct": 37,
+      "Mistral-7B-Instruct-v0.3": 21,
+      "Qwen2-72B-Instruct": 40,
+      "Qwen3.5-122B-A10B-FP8-fix": 47,
+      "human": 630
+    },
+    "4": {
+      "DeepSeek-V4-Flash-0731": 59,
+      "Llama-2-7b-chat-hf": 5,
+      "Llama-3.1-70B-Instruct": 28,
+      "Mistral-7B-Instruct-v0.3": 21,
+      "Qwen2-72B-Instruct": 39,
+      "Qwen3.5-122B-A10B-FP8-fix": 56,
+      "human": 631
+    }
+  }
+}

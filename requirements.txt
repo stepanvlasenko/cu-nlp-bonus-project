@@ -1,0 +1,14 @@
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==20.0.0
+scipy==1.15.3
+scikit-learn==1.7.2
+catboost==1.2.8
+transformers==4.57.6
+huggingface-hub==0.36.2
+safetensors==0.6.2
+sentencepiece==0.2.1
+requests==2.32.5
+xxhash==3.6.0
+protobuf==5.29.5
+matplotlib==3.11.2

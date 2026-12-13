@@ -1,0 +1,15 @@
+{
+  "card": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu_count": 1,
+  "n": 3000,
+  "seconds": 165.61912982398644,
+  "repeat_seconds": 165.51154530979693,
+  "max_difference": 0.0,
+  "changed": 0,
+  "identical": true,
+  "public_n": 4113,
+  "public_seconds": 225.59171601990238,
+  "peak_process_mib": 6265.80859375
+}
